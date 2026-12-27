@@ -1,0 +1,1 @@
+MATCH (n:KGNode {dataset_id:$dataset_id})-[:HAS_TIME_HYPOTHESIS]->(a:Assertion)-[:INFERRED_BY]->(i:Inference)-[:PREMISE]->(p:Paragraph) RETURN n.uid,a.object_literal,a.time_target,i.source_time_text,p.paragraph_id,p.text LIMIT 100;

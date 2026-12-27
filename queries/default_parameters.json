@@ -1,0 +1,13 @@
+{
+  "dataset_id": "zdq_thesis_v1_12363d36_enriched_20261031_zhibei",
+  "assertion_id": "A00168",
+  "person_name": "王士禛",
+  "event_id": "E-NZP-146",
+  "window_start": 1704,
+  "window_end": 1708,
+  "grades": [
+    "A",
+    "B"
+  ],
+  "work_id": "W-NZP-87"
+}

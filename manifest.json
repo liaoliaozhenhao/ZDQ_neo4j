@@ -1,0 +1,410 @@
+{
+  "dataset_id": "zdq_thesis_v1_12363d36_enriched_20261031_zhibei",
+  "parent_dataset_id": "zdq_thesis_v1_12363d36_enriched_20261031",
+  "source_zip_sha256": "31765e8d90f4be5e2658a901f0634231621efaae54caaf2f3b80353024f012f2",
+  "nodes": [
+    {
+      "label": "InputFile",
+      "path": "nodes/InputFile.csv",
+      "count": 163
+    },
+    {
+      "label": "Source",
+      "path": "nodes/Source.csv",
+      "count": 39
+    },
+    {
+      "label": "Paragraph",
+      "path": "nodes/Paragraph.csv",
+      "count": 3585
+    },
+    {
+      "label": "InformationItem",
+      "path": "nodes/InformationItem.csv",
+      "count": 26207
+    },
+    {
+      "label": "Verification",
+      "path": "nodes/Verification.csv",
+      "count": 381
+    },
+    {
+      "label": "ExternalSource",
+      "path": "nodes/ExternalSource.csv",
+      "count": 247
+    },
+    {
+      "label": "Person",
+      "path": "nodes/Person.csv",
+      "count": 1293
+    },
+    {
+      "label": "Place",
+      "path": "nodes/Place.csv",
+      "count": 1074
+    },
+    {
+      "label": "NameVariant",
+      "path": "nodes/NameVariant.csv",
+      "count": 1226
+    },
+    {
+      "label": "Assertion",
+      "path": "nodes/Assertion.csv",
+      "count": 2714
+    },
+    {
+      "label": "Evidence",
+      "path": "nodes/Evidence.csv",
+      "count": 2574
+    },
+    {
+      "label": "Inference",
+      "path": "nodes/Inference.csv",
+      "count": 200
+    },
+    {
+      "label": "Event",
+      "path": "nodes/Event.csv",
+      "count": 464
+    },
+    {
+      "label": "ParticipationAssertion",
+      "path": "nodes/ParticipationAssertion.csv",
+      "count": 863
+    },
+    {
+      "label": "WorkCandidate",
+      "path": "nodes/WorkCandidate.csv",
+      "count": 3143
+    },
+    {
+      "label": "RoleClaim",
+      "path": "nodes/RoleClaim.csv",
+      "count": 3057
+    },
+    {
+      "label": "CandidateLink",
+      "path": "nodes/CandidateLink.csv",
+      "count": 669
+    }
+  ],
+  "relationships": [
+    {
+      "type": "TRANSCRIBED_IN",
+      "path": "relationships/TRANSCRIBED_IN.csv",
+      "count": 21
+    },
+    {
+      "type": "IN_SOURCE",
+      "path": "relationships/IN_SOURCE.csv",
+      "count": 3998
+    },
+    {
+      "type": "FROM_FILE",
+      "path": "relationships/FROM_FILE.csv",
+      "count": 30934
+    },
+    {
+      "type": "CITES_PARAGRAPH",
+      "path": "relationships/CITES_PARAGRAPH.csv",
+      "count": 26207
+    },
+    {
+      "type": "CITES_EXTERNAL_SOURCE",
+      "path": "relationships/CITES_EXTERNAL_SOURCE.csv",
+      "count": 323
+    },
+    {
+      "type": "CITES_VERIFICATION",
+      "path": "relationships/CITES_VERIFICATION.csv",
+      "count": 27899
+    },
+    {
+      "type": "REFERS_TO",
+      "path": "relationships/REFERS_TO.csv",
+      "count": 1226
+    },
+    {
+      "type": "SUBJECT",
+      "path": "relationships/SUBJECT.csv",
+      "count": 2714
+    },
+    {
+      "type": "OBJECT",
+      "path": "relationships/OBJECT.csv",
+      "count": 1886
+    },
+    {
+      "type": "SUPPORTED_BY_ITEM",
+      "path": "relationships/SUPPORTED_BY_ITEM.csv",
+      "count": 3769
+    },
+    {
+      "type": "HAS_VERIFICATION",
+      "path": "relationships/HAS_VERIFICATION.csv",
+      "count": 1114
+    },
+    {
+      "type": "HAS_EVIDENCE",
+      "path": "relationships/HAS_EVIDENCE.csv",
+      "count": 3682
+    },
+    {
+      "type": "CITED_FROM",
+      "path": "relationships/CITED_FROM.csv",
+      "count": 2574
+    },
+    {
+      "type": "QUOTED_FROM",
+      "path": "relationships/QUOTED_FROM.csv",
+      "count": 2574
+    },
+    {
+      "type": "LOCATED_AT",
+      "path": "relationships/LOCATED_AT.csv",
+      "count": 541
+    },
+    {
+      "type": "REL_RECORD",
+      "path": "relationships/REL_RECORD.csv",
+      "count": 918
+    },
+    {
+      "type": "INFERRED_BY",
+      "path": "relationships/INFERRED_BY.csv",
+      "count": 200
+    },
+    {
+      "type": "PREMISE",
+      "path": "relationships/PREMISE.csv",
+      "count": 257
+    },
+    {
+      "type": "DESCRIBED_IN",
+      "path": "relationships/DESCRIBED_IN.csv",
+      "count": 467
+    },
+    {
+      "type": "OCCURRED_AT",
+      "path": "relationships/OCCURRED_AT.csv",
+      "count": 163
+    },
+    {
+      "type": "PARTICIPANT",
+      "path": "relationships/PARTICIPANT.csv",
+      "count": 863
+    },
+    {
+      "type": "IN_EVENT",
+      "path": "relationships/IN_EVENT.csv",
+      "count": 1113
+    },
+    {
+      "type": "MENTIONED_IN_SOURCE",
+      "path": "relationships/MENTIONED_IN_SOURCE.csv",
+      "count": 3045
+    },
+    {
+      "type": "EXTRACTED_FROM_ITEM",
+      "path": "relationships/EXTRACTED_FROM_ITEM.csv",
+      "count": 3143
+    },
+    {
+      "type": "IN_PARAGRAPH",
+      "path": "relationships/IN_PARAGRAPH.csv",
+      "count": 3045
+    },
+    {
+      "type": "ROLE_PERSON",
+      "path": "relationships/ROLE_PERSON.csv",
+      "count": 3057
+    },
+    {
+      "type": "ROLE_WORK",
+      "path": "relationships/ROLE_WORK.csv",
+      "count": 3057
+    },
+    {
+      "type": "CANDIDATE_WORK",
+      "path": "relationships/CANDIDATE_WORK.csv",
+      "count": 1017
+    },
+    {
+      "type": "CANDIDATE_EVENT",
+      "path": "relationships/CANDIDATE_EVENT.csv",
+      "count": 669
+    },
+    {
+      "type": "MENTIONS_PLACE",
+      "path": "relationships/MENTIONS_PLACE.csv",
+      "count": 53
+    },
+    {
+      "type": "HAS_TIME_HYPOTHESIS",
+      "path": "relationships/HAS_TIME_HYPOTHESIS.csv",
+      "count": 2
+    },
+    {
+      "type": "ABOUT_EVENT",
+      "path": "relationships/ABOUT_EVENT.csv",
+      "count": 70
+    }
+  ],
+  "node_counts": {
+    "InputFile": 163,
+    "Source": 39,
+    "Paragraph": 3585,
+    "InformationItem": 26207,
+    "Verification": 381,
+    "ExternalSource": 247,
+    "Person": 1293,
+    "Place": 1074,
+    "NameVariant": 1226,
+    "Assertion": 2714,
+    "Evidence": 2574,
+    "Inference": 200,
+    "Event": 464,
+    "ParticipationAssertion": 863,
+    "WorkCandidate": 3143,
+    "RoleClaim": 3057,
+    "CandidateLink": 669
+  },
+  "relationship_counts": {
+    "TRANSCRIBED_IN": 21,
+    "IN_SOURCE": 3998,
+    "FROM_FILE": 30934,
+    "CITES_PARAGRAPH": 26207,
+    "CITES_EXTERNAL_SOURCE": 323,
+    "CITES_VERIFICATION": 27899,
+    "REFERS_TO": 1226,
+    "SUBJECT": 2714,
+    "OBJECT": 1886,
+    "SUPPORTED_BY_ITEM": 3769,
+    "HAS_VERIFICATION": 1114,
+    "HAS_EVIDENCE": 3682,
+    "CITED_FROM": 2574,
+    "QUOTED_FROM": 2574,
+    "LOCATED_AT": 541,
+    "REL_RECORD": 918,
+    "INFERRED_BY": 200,
+    "PREMISE": 257,
+    "DESCRIBED_IN": 467,
+    "OCCURRED_AT": 163,
+    "PARTICIPANT": 863,
+    "IN_EVENT": 1113,
+    "MENTIONED_IN_SOURCE": 3045,
+    "EXTRACTED_FROM_ITEM": 3143,
+    "IN_PARAGRAPH": 3045,
+    "ROLE_PERSON": 3057,
+    "ROLE_WORK": 3057,
+    "CANDIDATE_WORK": 1017,
+    "CANDIDATE_EVENT": 669,
+    "MENTIONS_PLACE": 53,
+    "HAS_TIME_HYPOTHESIS": 2,
+    "ABOUT_EVENT": 70
+  },
+  "files": {
+    "import_graph.py": "262d9933357ea5d612a0fd8f7114de39e34b58ce481f48c0af2ddc07122150e3",
+    "README.md": "df028027cc5e775be16a08fa97651fafbffdffb91e5a92adc837e4b4d0a05c53",
+    "runtime_validation.json": "adbe3ea8e8a29650ace24a257b429dd0b02d00584d54e13a05a11fe4ef976cdd",
+    "知北游草补充报告.md": "ff9bc37cae3f86872b37adaab545b2edac6dcc14f78ba8102421e7d26b4f155e",
+    "补充结果与未补原因.md": "9cfcb57f646ef6dd5ee45fbb97d4fd1113e3d504a2eb866fb761274f497117ac",
+    "analysis/all_assertion_records.csv": "2974681e32400bda0e9fb2bad456f6b51ac8170ffd58a6ff692a43d3e5f165c0",
+    "analysis/coverage.json": "6fbbba6f1f4f068e8b199a108ac4ea943ce3e94060088c2b07a8bfe75f0183e5",
+    "analysis/enrichment_chains.csv": "61104e0c5568083f296202298b07fdba35795ec14dcbc695dad48120db5fdb97",
+    "analysis/full_rankings.csv": "fa382caf209e23d3f9d3d5b2891e0d31526cca01dc61aacd067291d5ddb88236",
+    "analysis/H1_period_profiles.csv": "541133876eed7ddc32109a375c65199242e8bdba66e55b3be9f02c70886b367e",
+    "analysis/H2_event_windows.csv": "08d7c83220d8ab6584bf58a2c9e16674f6d622c2a9a9ca1f51a3e2b988eff078",
+    "analysis/H3_focus_person.csv": "85614ecb183f56b0661461ddf2e893879ffeee07a682649b63bcfe47eb314a5e",
+    "analysis/main_edges.csv": "0f04b277eb3a59e7a39679c317d0d2ea92995f60d2cdd41ba47053ab4dc46880",
+    "analysis/provenance.csv": "aa6f79bb430240e5fcf37d086a4916a471e9339f68faa08102ff20623f486b38",
+    "analysis/robustness.csv": "db59d2de85f134ca8e286b3a1fa18da68e43424a9afbb27426496f3fdfed4fdc",
+    "analysis/rules.json": "ab3a65e148d2fdee1ed210709ef851eb8b29c8d67830f89dbacb33fa44a52753",
+    "analysis/sensitivity.csv": "96629e61a2ee319d8d258df574019e82ac026db44d92a75459092a24ea8c2aab",
+    "analysis/知北游草补充关系.csv": "ed6b46b0e0831b40713ea4a1c3d515859a7f8ecfc9ead3cacfb9ef58b750790d",
+    "history/parent_enrichment_validation.json": "e523e10a8e5f5c70ea2a0722ed0d689940eb766914110fb5d3e4824b2ca5b260",
+    "history/parent_independent_validation.json": "9b8c8722d6e66e8c51a177637f31ea63338d0d7fb5a7aab5dac55e2db37f839b",
+    "history/parent_rebuild_validation.json": "c8406287c9787b76c1f088b39ef09ebaf94570df381902aa9ec9efd17e4e1764",
+    "history/parent_runtime_validation.json": "57eff4586f4d7441631a55c8b6e31b1d4cc7a798acefc0b96162e93f0d7d6c56",
+    "nodes/Assertion.csv": "4ca4fc7d897e422fa78154d1039ea72bf8ca27f259128d0efc90c9f0c937d2c8",
+    "nodes/CandidateLink.csv": "1fc925b5eafbc10d3199dbb05d5967de86f6b8bbeaeb6a59604bc135905d5c3b",
+    "nodes/Event.csv": "3ac6af1a80255ddf6a05ab3c09827876e68b67122da2b02ede23e3a741ebf99c",
+    "nodes/Evidence.csv": "8aaedd78d72d6b0c6e80ee3ccf8363d46ad692158498e6093a1d77c08d7f03ad",
+    "nodes/ExternalSource.csv": "a5378a48543a0df470e5aaa488d524c81b37f2f1a48d28044190354fd11a54f6",
+    "nodes/Inference.csv": "8c127fd5938fde0f0cffd85ca84a1119568af17608e7e58b6200f946c7c39d14",
+    "nodes/InformationItem.csv": "13386f2466afdd08959b6de343e759890d3b6be4f923bf4fb0c5740183333026",
+    "nodes/InputFile.csv": "00ff7bf213dabb98f777af22b194f03d53edd1a19e0a8ae39b284f9501331b9d",
+    "nodes/NameVariant.csv": "9a0c6a5b2b7f64ddd681a6d22a35e6161a72a51189bc18722c22f2372d08112f",
+    "nodes/Paragraph.csv": "b9dc6afef4b59ddc7a683400b7a0efb2dac0296e07c72a5c9cd5d07085129337",
+    "nodes/ParticipationAssertion.csv": "d8c1b83a811573e7291bc04d56588489d11b31d50bfb60267c8e95cca7b6e8d3",
+    "nodes/Person.csv": "bfaeba483cc9c6d30a3ffb92fc5254ecebd7d88a42e23a7dae024a0646e89fc1",
+    "nodes/Place.csv": "0e3d26834441e19823ff2ecd527e91496c68ca9dfc82478b87153925c880afc3",
+    "nodes/RoleClaim.csv": "cc1fe66fd83ec20ace8c6001c827d918a60151a293b09808835259f897bfff01",
+    "nodes/Source.csv": "b855e244dcb1d39d9b4a157fc2147fc78e6eeda919785030284b28f1f8b41030",
+    "nodes/Verification.csv": "caa4f1a5efa432a5748f6548042d2c204e0c798757c22788f8d4fabc42e47d7a",
+    "nodes/WorkCandidate.csv": "e0fe5a224816845845e9791fc0980ef02a9eef9a7e9c37b7542981631d1b5d0a",
+    "queries/01_论断到原文与卷内查证.cypher": "1f5d7382248340eb0ce5c69b34ac8716bf7f22b41b2dd485c00ecd8affa45459",
+    "queries/02_H1分期与地域覆盖率.cypher": "45c81939470e2126685fd9dddb198cee85b22df2b05375ab33896d2f96b3cdde",
+    "queries/03_H2窗口首次见载.cypher": "aae464e92b1e9f53d4ac4d82e0f86013215c8fbd6136c4f2b23a838d89d1f4cc",
+    "queries/04_H3焦点人物阶段份额.cypher": "881e16945337bf9fa1f961399d7b815cf7ccec02e3aa5e8c2945280e6bb210a9",
+    "queries/05_事件参与证据路径.cypher": "fc36791c865184bf5a37c76757a7eaad29ebca63ae8b1245ff3f00b11796aa06",
+    "queries/06_人物完整记录排名.cypher": "9a9690c6cb23636c27f30bdc421af0e4b52699d94cb913f7c2be2c7eb1135245",
+    "queries/07_复核队列与作品候选.cypher": "a487d668a55faf797d5b5df5601c70895d7e1cf7768b524b77b318c1ab13f08a",
+    "queries/08_补充链条溯源.cypher": "607c1d77dfb5e678b6ff17cbef034279ec9741e120f313ac0ce7c830fd16f705",
+    "queries/09_补充时间与推理前提.cypher": "c72db3798f8726d5fd7b129e1dcdfca75774c5343c03c2119d0986c7551464c1",
+    "queries/default_parameters.json": "c000a751ca8257a0d4501707573d92fb3af5ac00c6ccbcf1fbe08f8f97cd09fe",
+    "relationships/ABOUT_EVENT.csv": "8c099fec2824d70974bd5aedd623c067216617619b0cde0d2f7c7fe671f888c4",
+    "relationships/CANDIDATE_EVENT.csv": "24b2ee7dfdcd3672091423c9cd5a6fccbb1ef5560bc5fafcb282623ec96105b3",
+    "relationships/CANDIDATE_WORK.csv": "3e084a79eec7bd19415c392d62ce935c27b182a931f1aab0974bf2462fd3ae7e",
+    "relationships/CITED_FROM.csv": "2c4ec5b44a528013929f82d9e89dd1e6788bdc02036d0c41d1342fc9c43c5394",
+    "relationships/CITES_EXTERNAL_SOURCE.csv": "4b0f8e3584feb408a31f963e8f21fe25d68a7dee15737eebfd212b3d9a456dad",
+    "relationships/CITES_PARAGRAPH.csv": "9345826ab4277d52a472719554ce89d8b865446e0a2810f76bf8f51b6cd00084",
+    "relationships/CITES_VERIFICATION.csv": "6c3c744103bbb26ae0912f75d1212ae943b1dcd6c13faaf92b9dff1512f994d0",
+    "relationships/DESCRIBED_IN.csv": "d3bd931fcc0b1c378d55bb6c529f7d974a1fa7b8c89347d6d66154eb855a5b3c",
+    "relationships/EXTRACTED_FROM_ITEM.csv": "6002eac40469308bb3bee92a042920e94a22d39326cabfe01e459d244bbd8c2a",
+    "relationships/FROM_FILE.csv": "91de21c4b8a6a682077aff8cece56c3d75af0184040691feb4d3ac6d4355aaaa",
+    "relationships/HAS_EVIDENCE.csv": "fc779819389df68a4dd69960bedbe0f4fe670790cdcb1c8840ad9e2333e29f5f",
+    "relationships/HAS_TIME_HYPOTHESIS.csv": "17196619a441960fcf097dd02e72667c6aed0e0414882592d606a0e5b7ebc3b2",
+    "relationships/HAS_VERIFICATION.csv": "251e856c5f22ea77b9f1ffc6c3a8b72e24389a74b73f09a22cd95d4b573358b3",
+    "relationships/INFERRED_BY.csv": "571efe2e3fb7ed8792f1071a508a6c8d60a83380fa3805b256ae9456f84b8b0a",
+    "relationships/IN_EVENT.csv": "443857c8052a72ae38ff92e5cfd4e3a12b878641ead80b3a62c9ecb561b650e9",
+    "relationships/IN_PARAGRAPH.csv": "4cda97a8ed1799ae134729885ab837604d7c0aaa9ff442f14fd6ef75058ede45",
+    "relationships/IN_SOURCE.csv": "73e37741a53bf031a22e3ee69a4fd915c0425b7571bb3700074d2f88b4777960",
+    "relationships/LOCATED_AT.csv": "7f0457863869d8dfeb8a1ea98d517081543c0df99a4990ae77fc4d7073d9e95d",
+    "relationships/MENTIONED_IN_SOURCE.csv": "e17e7acae4728206b58f06eaf5e72fd384fef3bea6dc0254c4a133a5ebc58579",
+    "relationships/MENTIONS_PLACE.csv": "1a006c074dae526df03b67244c70bc1f3df10cc88b77697c7d6e22c7e505ee8f",
+    "relationships/OBJECT.csv": "c7b3578b10feb2cee32599326590fc7c7d3706bd0fb8f3b807a3b85f3c83645c",
+    "relationships/OCCURRED_AT.csv": "ca867cc9759a14f75ca3ca93c6772e59d1aab9f4eec34ec03ee94a427b374ced",
+    "relationships/PARTICIPANT.csv": "a91212cba6bcc66f01daf05d2775faa4fe542699d0a51e4935ec24929759e93c",
+    "relationships/PREMISE.csv": "b0e3e88797fb5b1b38e698b0e2a11d1fb2ee0a42cd8071cc63fc02ee1ea02c59",
+    "relationships/QUOTED_FROM.csv": "08bc110e73ae71ab6b096e848c9f647cc9ed3059dabd8e79985ae8d284e00e94",
+    "relationships/REFERS_TO.csv": "e27899c0a80725ec20084bae5210edb11d1a4b7a234d7d285c2208478332b7ae",
+    "relationships/REL_RECORD.csv": "e636eb5f5e5bac2876ebfb12faa5c4f1cb8101b1c671df677999498c828eeb0a",
+    "relationships/ROLE_PERSON.csv": "5981b1effefe1d5a3aa684344325f9bc438575ae5d0360f7e91228b1458e1bc4",
+    "relationships/ROLE_WORK.csv": "816a70361db3ca55f1ec877ed41d10ee330a041d897594f2912b2f8808f00bdb",
+    "relationships/SUBJECT.csv": "3af7a2ea7859233c2b115952b0c3c14012b079058069f601c88532f72bac7188",
+    "relationships/SUPPORTED_BY_ITEM.csv": "175a328b02f58d98de4a7160e05ae1b1d19369c9990eef15b5f67af692d8e82d",
+    "relationships/TRANSCRIBED_IN.csv": "73d58c5647d24230bc3150255b94ed695884abf2a21eec327b5d5d7200ba617c",
+    "review/enrichment_changes.csv": "c5e9ffb9a41edab068a7623f1e7c9c66a20fa007cca79ab32449ff2f1279d94b",
+    "review/enrichment_exclusions.csv": "b5cf0ab6668a2fb6c23df70d1a8d95ec702257e5e3f4c774fa746c02ac377109",
+    "review/person_crosswalk.csv": "5c4d2eea23e0a54275b68e6e889be9169d3fc0bae45a68abadab620bf23d77f5",
+    "review/知北游草人物映射.csv": "d755f2555cae51d45b531b42412ff39ea7991946012ba6a21dbcd7452d75eef3",
+    "review/知北游草逐条分析.csv": "d95980501d9b9b1d8803e7a6edd47f4b88ee2b4f08e0c2651bc4268437e1762e",
+    "schema/constraints.cypher": "4977e974fd90fb58b925f93233396f04fec345e997e7bb768ed24a9ef6d0cfad",
+    "source_snapshot/baseline_v1.zip": "8e051b07294416419d06955d2a3fea0cf56be22c0fcaef23061799e93824f773",
+    "source_snapshot/v3_csv.zip": "e4699cf102a926bd18e9515ab376adf8694851f8f052467ba53852e83ad94478",
+    "source_snapshot/《知北游草》信息条目梳理表_修正版.xlsx": "f53c51015d4c1adb478d3e18a241492fef911b7bb72f1761c8208577306c2d24",
+    "supplemental/卷内W事项与原说明.csv": "867f3cb2a7cc3bad1915ed84598ac895de8065fedcad7daba2f71266a1ef6c85",
+    "supplemental/时间范围与两解待核.csv": "bbd91e9c11e7c02072866798850c8448f3b84a2946c70b96f57967fba7244082",
+    "supplemental/知北游草人物索引原表.csv": "c2c5b1970fdccd216771884409412396e76a227328dabd302ebb53cefaccb1ce",
+    "supplemental/知北游草考订与旧号对照原表.csv": "7ec7d3bc199570178011c09a4626d829272e84f9ed4b823a03eb83d5353d22e2",
+    "supplemental/补充原文溯源清单.csv": "423168727bfa502b533674109b07f25ee5e18d01221df428dfefe3620a0090fe",
+    "supplemental/角色候选待核.csv": "5aceb6152103e826c1087c235826ec5e089689b25c94389cc42d24ffa04d5ed5",
+    "tools/enrich_v1_from_v3.py": "ca0cf5f550af711e7a5bdc70bfad126bfbf6c077307f1df3968903eeb8276f6e",
+    "tools/verify_enriched_graph.py": "820f0089d52379e535a19e624b97b9ec0703ec0505830ec658851083436fe575",
+    "zhibei_offline_validation.json": "91712272e5e9bd41bc2447ec466e4ed49ad99bc038a40d3f55170fef5d830aeb"
+  },
+  "neo4j_target": "5.26 HTTP transactional endpoint",
+  "runtime_validation_file": "runtime_validation.json"
+}

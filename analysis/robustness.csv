@@ -1,0 +1,4 @@
+comparison,unified_person_count,spearman_full_population,top10_overlap_count,top10_tie_rule
+A vs AB,216,0.47279680851218603,9,记录数降序，person_id升序；并列边界另需解释
+AB vs ABC,223,0.9530011814028778,10,记录数降序，person_id升序；并列边界另需解释
+A vs ABC,223,0.4655169830752557,9,记录数降序，person_id升序；并列边界另需解释

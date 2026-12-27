@@ -1,0 +1,10 @@
+{
+  "main_records": 605,
+  "main_named_alters": 216,
+  "single_year_in_four_periods": 226,
+  "missing_year": 353,
+  "range_or_alternatives": 9,
+  "dated_before_periods": 15,
+  "dated_after_periods": 2,
+  "unknown_region_alters": 122
+}

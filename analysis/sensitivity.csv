@@ -1,0 +1,5 @@
+rule,records,alters,undated,uncertain_or_range,period_counts
+main_AB_named,605,216,353,362,"{""1"":48,""2"":83,""3"":62,""4"":33}"
+AB_all_contact_labels,627,234,353,365,"{""1"":48,""2"":86,""3"":78,""4"":33}"
+AB_identity_A_or_B,318,74,169,174,"{""1"":28,""2"":58,""3"":22,""4"":21}"
+AB_explicit_year_only,75,37,0,0,"{""1"":12,""2"":22,""3"":12,""4"":14}"

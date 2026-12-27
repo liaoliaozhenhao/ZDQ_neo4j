@@ -1,0 +1,1 @@
+MATCH (a:Assertion {dataset_id:$dataset_id})-[:HAS_EVIDENCE]->(e:Evidence)-[:QUOTED_FROM]->(p:Paragraph) WHERE a.enrichment_version IS NOT NULL RETURN a.assertion_id,a.assertion_type,p.source_id,p.paragraph_id,e.quote,a.status LIMIT 100;

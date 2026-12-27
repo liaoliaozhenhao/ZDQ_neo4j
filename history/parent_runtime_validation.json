@@ -1,0 +1,6 @@
+{
+  "neo4j_runtime_tested": false,
+  "offline_validation_passed": true,
+  "reason": "Isolated Neo4j service exited without diagnostics; no live import claim for this version.",
+  "importer_format": "same CSV uid/props_json and HTTP importer as v1, assertion-chain count generalized to manifest"
+}
